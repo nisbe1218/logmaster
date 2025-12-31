@@ -1,4 +1,4 @@
-# demo2
+# 
 
 Ce projet est une application web Java basée sur les Servlets, JSP et Maven. Il permet la gestion de commandes, produits, utilisateurs et la consultation de logs via une interface d’administration.
 
